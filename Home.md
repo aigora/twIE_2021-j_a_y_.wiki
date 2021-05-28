@@ -55,3 +55,16 @@ El jugador debe seleccionar el nivel para empezar el juego, se recomienda desde 
 
 Las funciones int posicion X e Y detecta los movimientos del personaje.
 Los comandos son WASD, que corresponde con los funciones de up,down,left y right.
+
+
+//foto del jugador moviendo.
+
+Cuando el jugador llega a la meta, la pantalla de juego se pasará directamente al siguiente nivel por la función void menu_juego(), donde los mapas de cada nivel están unidos.  
+Recordamos que el jugador debe coger las estrellas para conseguir puntuaciones en su ranking
+
+//foto de cada nivel 
+
+Después de que el jugador pase todos los niveles, aparecerá el resultado de las estrellas cogidas, como la siguiente imagen:
+
+//foto de estrellas/rankin
+
