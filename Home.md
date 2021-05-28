@@ -56,9 +56,11 @@ Las funciones int posicion X e Y detecta los movimientos del personaje.
 Los comandos son WASD, que corresponde con los funciones de up,down,left y right.
 
 
-![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/2nivel%20pero%20con%20la%20figura%20en%20el%20final.jpeg)
 
 Cuando el jugador llega a la meta, la pantalla de juego se pasará directamente al siguiente nivel por la función void menu_juego(), donde los mapas de cada nivel están unidos.  
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/2nivel%20pero%20con%20la%20figura%20en%20el%20final.jpeg)
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/2nivel%20pero%20con%20la%20figura%20en%20el%20final.jpeg)
+
 Recordamos que el jugador debe coger las estrellas para conseguir puntuaciones en su ranking
 
 - Nivel 1: 
@@ -67,7 +69,7 @@ Recordamos que el jugador debe coger las estrellas para conseguir puntuaciones e
 
 - Nivel 2:
 
-![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Inicio%20de%20juego2.jpeg)
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/2do%20nivel.jpeg)
 
 - Nivel 3:
 
