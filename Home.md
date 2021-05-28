@@ -2,13 +2,14 @@ Bienbenidos a JAY
 
 ![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/logo.png)
 
+- **DIAGRAMA**
+
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/diagrama.png)
 Grupo E-100
 
 **INTRODUCCIÓN**
 
 Bienvenidos a JAY
-
-https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/logo1%20-%20Ya%20ajustado.png
 
 El JAY es un juego arcade, que tiene lugar en un laberinto horizontal. En busca de aventuras, entrarás en una cueva por causalidad, donde se encuentran unas estrellas mágicas por los pasillos. Desde ese momento decides conseguir todas las estrellas mágicas que hay en estas cuevas. Consigue tus estrellas mágicas!!!
 
@@ -21,7 +22,8 @@ La comparación de nuestro resultado final y el planteamiento inicial tuvo algun
 Como podéis observar en la siguiente fotografía, nuestro resultado final. 
 Nada más al abrir el juego podemos ver el menú principal, donde está formado por 3 partes: El juego, las instrucciones y Registro. 
 
-//foto de menu principal 
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Menu%20principal.jpeg)
+
 //foto de funciones de la parte menu principal
 
 Según las fotografías, el primer paso que debe dar el jugador es ir la parte de las instrucciones, donde encontramos la void instrucciones que están unidas por un fichero (llado) para poder que el jugador entienda cuales son las instrucciones del juego. 
@@ -30,12 +32,11 @@ Según las fotografías, el primer paso que debe dar el jugador es ir la parte d
 
 Cuando el jugador termine de ver las instrucciones volvera al menu principal 
 
-//menu principal 
-//foto de registro
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Menu%20principal.jpeg)
+
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Registro.jpeg)
 La fotografía de la parte de registro, donde el jugador puede registrar y  añadir contraseña, de ese modo las funciones void registro() y void revision() podrá pasar los datos que el jugador ha rellenado al fichero users.txt.
 
-//fodo de nombre 
-//foto de contraseña 
 
 Después de que el jugador haya registrado, debe ir la parte de usuario para acceder, como aparece en siguiente fotografía:
 
@@ -45,7 +46,7 @@ De ese modo se podrá comprobar que los datos fueron guardados en el fichero.
 
 Después de que el jugador haya entrado correctamente con su usuario, se dirigirá directamente hacia el contenido de juego.
 
-//juego
+**Juego**
 
 El juego está formado por 3 niveles, cada nivel corresponde con su dificultad
 
@@ -57,14 +58,20 @@ Las funciones int posicion X e Y detecta los movimientos del personaje.
 Los comandos son WASD, que corresponde con los funciones de up,down,left y right.
 
 
-//foto del jugador moviendo.
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/2nivel%20pero%20con%20la%20figura%20en%20el%20final.jpeg)
 
 Cuando el jugador llega a la meta, la pantalla de juego se pasará directamente al siguiente nivel por la función void menu_juego(), donde los mapas de cada nivel están unidos.  
 Recordamos que el jugador debe coger las estrellas para conseguir puntuaciones en su ranking
 
-//foto de cada nivel 
+- Nivel 1: 
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Primer%20nivel.jpeg)
+
+- Nivel 2:
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Inicio%20de%20juego2.jpeg)
+
+- Nivel 3:
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/incio%20nivel3.jpeg)
 
 Después de que el jugador pase todos los niveles, aparecerá el resultado de las estrellas cogidas, como la siguiente imagen:
 
-//foto de estrellas/rankin
-
+![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/ranking.jpeg)
