@@ -64,12 +64,15 @@ Cuando el jugador llega a la meta, la pantalla de juego se pasará directamente 
 Recordamos que el jugador debe coger las estrellas para conseguir puntuaciones en su ranking
 
 - Nivel 1: 
+
 ![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Primer%20nivel.jpeg)
 
 - Nivel 2:
+
 ![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Inicio%20de%20juego2.jpeg)
 
 - Nivel 3:
+
 ![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/incio%20nivel3.jpeg)
 
 Después de que el jugador pase todos los niveles, aparecerá el resultado de las estrellas cogidas, como la siguiente imagen:
