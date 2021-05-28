@@ -24,11 +24,10 @@ Nada más al abrir el juego podemos ver el menú principal, donde está formado 
 
 ![](https://github.com/aigora/twIE_2021-j_a_y_/blob/master/fotos/Menu%20principal.jpeg)
 
-//foto de funciones de la parte menu principal
 
 Según las fotografías, el primer paso que debe dar el jugador es ir la parte de las instrucciones, donde encontramos la void instrucciones que están unidas por un fichero (llado) para poder que el jugador entienda cuales son las instrucciones del juego. 
 
-//INTRUCCIONES 
+ 
 
 Cuando el jugador termine de ver las instrucciones volvera al menu principal 
 
@@ -40,7 +39,6 @@ La fotografía de la parte de registro, donde el jugador puede registrar y  aña
 
 Después de que el jugador haya registrado, debe ir la parte de usuario para acceder, como aparece en siguiente fotografía:
 
-//foto de usuario 
 
 De ese modo se podrá comprobar que los datos fueron guardados en el fichero.
 
@@ -50,7 +48,7 @@ Después de que el jugador haya entrado correctamente con su usuario, se dirigir
 
 El juego está formado por 3 niveles, cada nivel corresponde con su dificultad
 
-//foto de los niveles 
+
 
 El jugador debe seleccionar el nivel para empezar el juego, se recomienda desde el nivel 1.
 
